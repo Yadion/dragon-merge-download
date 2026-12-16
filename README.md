@@ -1,6 +1,6 @@
-# Dragon Merge: Testfassung 0.1.30 (Windows)
+# Dragon Merge: Testfassung 0.1.32 (Windows)
 
-Stand: 16.12.2026. Für Windows 10 und 11, je rund 41 MB.
+Stand: 16.12.2026. Für Windows 10 und 11, je rund 46 MB.
 
 | Fassung | Wofür | Download |
 |---|---|---|
@@ -17,12 +17,14 @@ Beide Fassungen können nebeneinander installiert sein.
 
 Für ein Update einfach die neue Setup ausführen, der Spielstand bleibt. Entfernen geht über Windows-Einstellungen > Apps.
 
-## Neu in 0.1.30
+## Neu in 0.1.32
 
-- Buch unten links (Taste B) mit Tipps, Guide, Chronik und Steuerung
-- fünf neue Kampfbühnen, Intro und Verschmelzen überarbeitet
-- mehrere Torbosse fairer, Auto-Team wählt besser
-- DEV: Startstände für jeden Spielabschnitt, Ereignisse und Niederlagen auf Knopfdruck
+- alle Spielmenüs neu gezeichnet: Team, Sammlung, Verschmelzen, Drachenei, Kessel mit Nest, Alchemie, Verbesserungen, Forschung, Bosse, Türme, Händler und Drachenfenster
+- 50 Landschaften: jedes Kapitel sieht anders aus, dazu Regen, Schnee, Asche und mehr
+- Niederlagen dauern nur noch 4 Sekunden, ein Klick überspringt sie
+- keine weißen Blitze mehr, das (!) zeigt nur noch die lohnendste Stelle
+
+Besonders hilfreich: Findest du dich in den neuen Menüs zurecht, und ist irgendwo ein Knopf oder Text schwer zu erkennen?
 
 ## Rückmeldung
 
@@ -31,6 +33,6 @@ Was war unklar, wo hat es gehakt, wann wurde es langweilig oder zu schwer? Schre
 ## Prüfsummen (SHA-256)
 
 ```
-6df495812f7d92b9e66842611b236e062ab072a83888132a081c52ec884492fb  Dragon-Merge-Setup.exe
-ae5a41c752c6d9ce38a7f82b7942bb4a2d0ecf2ead3509643d7dd5fad1c8dbb2  Dragon-Merge-DEV-Setup.exe
+c8a04d142aa3eaed308361ea10befee34043a0acfc7cf5a268d43d4769556cf4  Dragon-Merge-Setup.exe
+177f1f38db87c37539607896970ce1401084a085448290000bfb3b98e30a3787  Dragon-Merge-DEV-Setup.exe
 ```
