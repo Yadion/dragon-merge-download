@@ -59,6 +59,6 @@ Was war unklar, wo hat es gehakt, wann wurde es langweilig oder zu schwer? Schre
 ## Prüfsummen (SHA-256)
 
 ```
-61026366d3e27a19f6f6a562718c2dbbe7902be5b94ed040621e385b28f22b0a  Dragon-Merge-Setup.exe
-21222883b6f804a498d2a28d6137b92f3348aa63f14f1eb217f8ba87b3f85971  Dragon-Merge-DEV-Setup.exe
+7e49693e4b77dd290de14e88c58af25bed4ff6e1698aba8ad01b23c304611769  Dragon-Merge-Setup.exe
+4ea97475547dd51e5c7553e5ddd95c31c2731b6cbf41328a7cb3388ee3e2bbd9  Dragon-Merge-DEV-Setup.exe
 ```
