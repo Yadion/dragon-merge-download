@@ -1,4 +1,4 @@
-# Dragon Merge: Testfassung 0.1.61 (Windows)
+# Dragon Merge: Testfassung 0.1.65 (Windows)
 
 Stand: 21.12.2026. Für Windows 10 und 11, je rund 50 MB.
 
@@ -14,29 +14,32 @@ Beide enthalten dasselbe Spiel und benutzen denselben Spielstand.
 1. Setup herunterladen und doppelklicken.
 2. Dem Assistenten folgen. Adminrechte sind nicht nötig.
 
-Für ein Update einfach das neue Setup ausführen, der Spielstand bleibt. Entfernen geht über Windows-Einstellungen > Apps.
+Für ein Update einfach das neue Setup ausführen, deine Spielstände bleiben. Entfernen geht über Windows-Einstellungen > Apps.
 
 **Windows zeigt „Der Computer wurde durch Windows geschützt“?** Das ist kein Virenfund. Windows kennt die Datei noch nicht, weil sie keine bezahlte Signatur hat. „Weitere Informationen“, dann „Trotzdem ausführen“. Mit den Prüfsummen unten kannst du kontrollieren, dass deine Datei unverändert ist. Meldet dein Virenscanner das Setup, nimm die ZIP und schreib mir bitte kurz.
 
-## Neu seit 0.1.50
+## Neu seit 0.1.61
 
-[![Die Opferschale](patchnotes/bilder/0.1.61_schale.jpg)](patchnotes/0.1.61.md)
+[![Die Startseite](patchnotes/bilder/0.1.65_startseite.jpg)](patchnotes/0.1.65.md)
 
-- **[Opferschale](patchnotes/0.1.61.md):** Überzählige Kopien werden zu Kraft, damit rufst du sicher den Drachen, den du willst. Sie ersetzt das Verschmelzen.
-- **[Drei Rituale](patchnotes/0.1.60.md):** episch ab Tor 15, legendär ab Tor 25, uralt ab Tor 40.
-- **[Schwachstellen](patchnotes/0.1.59.md):** Zieh den passenden Drachen ins Licht vor dem Torboss und triff kritisch.
-- **[Zeitstufe und Herausforderungen](patchnotes/0.1.58.md):** Nach der Zeitwende kämpfst du um deine Startzone, besiegte Bosse forderst du erneut heraus.
-- **[Bosswut](patchnotes/0.1.57.md):** 90 Sekunden Zeit, danach wird der Boss wütend, statt dass du sofort verlierst.
-- **[Einführung bis Tor 15](patchnotes/0.1.52.md):** Das Spiel öffnet sich Stück für Stück und zeigt dir jedes Mal, was neu ist.
+- **[Startseite](patchnotes/0.1.65.md):** Drei Spielstände, Einstellungen für alle und im Hintergrund die 50 Bühnen. Dein bisheriger Spielstand ist Reise 1.
+- **[Vollbild](patchnotes/0.1.65.md):** Das Spiel startet im Vollbild, die Größe wählst du in den Einstellungen.
+- **[Tauschen im Kampf](patchnotes/0.1.64.md):** Zieh Drachen jederzeit auf einen anderen Platz. Auch Turmbosse zeigen ihre Schwachstelle, und Eier brüten nach neuen Zeiten.
+- **[Zeitstufe](patchnotes/0.1.63.md):** Sie startet sofort und hat mindestens 6 Wellen. Kessel und goldenes Ei haben neue Chancen.
+- **[Ein starker Anfang](patchnotes/0.1.62.md):** Schatzkisten und geführter Teambau bis Tor 9.
 
-[![Schwachstelle am Torboss](patchnotes/bilder/0.1.59_ziehen.jpg)](patchnotes/0.1.59.md)
+[![Tauschen im Kampf](patchnotes/bilder/0.1.64_tauschen.jpg)](patchnotes/0.1.64.md)
 
-Besonders hilfreich: Fühlen sich Opferschale, Kessel und Rituale unterschiedlich genug an? Und ist etwas davon viel zu billig oder zu teuer?
+Besonders hilfreich: Findest du dich auf der Startseite sofort zurecht? Und reicht dir die Zeit, um im Kampf Drachen zu tauschen?
 
 **[Alle Patchnotes](patchnotes/README.md)**
 
 ## Versionen
 
+- [0.1.65](patchnotes/0.1.65.md) Die Startseite: drei Spielstände, Einstellungen für alle, die 50 Bühnen im Hintergrund
+- [0.1.64](patchnotes/0.1.64.md) Alles an seinen Platz: Tauschen im Kampf jederzeit, Schwachstelle in allen Türmen, neue Brutzeiten, Opferschale mit Stern-Kopien, Kopien überall sichtbar
+- [0.1.63](patchnotes/0.1.63.md) Die Zeitstufe legt los: startet sofort, mindestens 6 Wellen, Karten ohne Wiederholung, Schwachstelle ab Tor 10, neue Kesselchancen, Auto-Team ohne Leveln
+- [0.1.62](patchnotes/0.1.62.md) Ein starker Anfang: Schatzkisten und geführter Teambau bis Tor 9, eine Schrift für alles, Forschung im Fünfeck mit Schloss, Zeitpaket nie unter 100 %
 - [0.1.61](patchnotes/0.1.61.md) Die Opferschale statt Verschmelzen: Kopien werden Kraft, der Ruf gelingt immer. Der Kessel gibt sofort einen Drachen
 - [0.1.60](patchnotes/0.1.60.md) Drei Rituale: episch ab Tor 15, legendär ab Tor 25, uralt ab Tor 40, eigene Schrift für große Banner, Quests und Diamanten-Shop entfernt
 - [0.1.59](patchnotes/0.1.59.md) Die Schwachstelle: Licht vor dem Torboss, passenden Drachen hineinziehen, kritischer Treffer mit Wirkung je Element
@@ -75,6 +78,6 @@ Was war unklar, wo hat es gehakt, wann wurde es langweilig oder zu schwer? Schre
 ## Prüfsummen (SHA-256)
 
 ```
-fab301160e58d4cb51a4ffb7ac9946eadb0bc34e890edf9382a4100bbed24f1f  Dragon-Merge-Setup.exe
-d32612747cc2821d77c406b45968419cfe97f46525e0b2704130193a67bfa9a7  Dragon-Merge.zip
+b0425bc53ee1ddccaa682659e8fbade7feb65e3ebe1670787133517ff77d5f41  Dragon-Merge-Setup.exe
+78f67c6ba92d3c1bbd55d0ccb63d8ed79a26804ec8e87716b7e7c4c6c5d9e01e  Dragon-Merge.zip
 ```

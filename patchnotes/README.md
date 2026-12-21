@@ -4,6 +4,10 @@ Jede Version mit Bildern. Ältere Versionen stehen kurz in der [README](../READM
 
 | Version | Thema |
 |---|---|
+| [0.1.65](0.1.65.md) | Die Startseite: drei Spielstände, Einstellungen für alle, die 50 Bühnen im Hintergrund |
+| [0.1.64](0.1.64.md) | Alles an seinen Platz: Tauschen im Kampf jederzeit, Schwachstelle in allen Türmen, neue Brutzeiten, Opferschale mit Stern-Kopien, Kopien überall sichtbar |
+| [0.1.63](0.1.63.md) | Die Zeitstufe legt los: startet sofort, mindestens 6 Wellen, Karten ohne Wiederholung, Schwachstelle ab Tor 10, neue Kesselchancen, Auto-Team ohne Leveln |
+| [0.1.62](0.1.62.md) | Ein starker Anfang: Schatzkisten und geführter Teambau bis Tor 9, eine Schrift für alles, Forschung im Fünfeck mit Schloss, Zeitpaket nie unter 100 % |
 | [0.1.61](0.1.61.md) | Die Opferschale statt Verschmelzen: Kopien werden Kraft, der Ruf gelingt immer. Der Kessel gibt sofort einen Drachen |
 | [0.1.60](0.1.60.md) | Drei Rituale: episch ab Tor 15, legendär ab Tor 25, uralt ab Tor 40, eigene Schrift für große Banner, Quests und Diamanten-Shop entfernt |
 | [0.1.59](0.1.59.md) | Die Schwachstelle: Licht vor dem Torboss, passenden Drachen hineinziehen, kritischer Treffer mit Wirkung je Element |
