@@ -4,23 +4,6 @@ Jede Version mit Bildern. Ältere Versionen stehen kurz in der [README](../READM
 
 | Version | Thema |
 |---|---|
-| [0.2.5](0.2.5.md) | Drachen in Flammen: Feuer um epische, legendäre und uralte Drachen, alle 150 im Kampf feiner gezeichnet |
-| [0.2.4](0.2.4.md) | Eine Welt aus einem Guss: Basis, 50 Bühnen, Geisterwelt und Zeitstufe neu, doppelt so fein und mit Bewegung |
-| [0.2.3](0.2.3.md) | Das späte Spiel: Essenz für die Opferschale, gleichmäßigere Tore, fester Chronos, klügeres Auto-Team |
-| [0.2.2](0.2.2.md) | Sauber ausgerichtet: Zeiger und Forschung mittig, ganze Texte, stärkere Vorstufen der Wächter |
-| [0.2.1](0.2.1.md) | Ruhe im Team: kein Dauerfeuer der Fähigkeiten mehr |
-| [0.2.0](0.2.0.md) | Ein neues Gesicht: neuer Name, Chronos als Drache mit Schwachstelle, alle Gegner und Bosse neu, Eier, Nest, Kessel, Basis und Oberfläche neu gezeichnet |
-| [0.1.76](0.1.76.md) | Neue Drachen, neue Gegner: 150 Drachen, acht Gegnerarten aus sechs Rassen, 50 Torbosse, Vorstufen der Turmwächter, Kamera weiter weg |
-| [0.1.75](0.1.75.md) | Platz für 150 Drachen: gemeinsamer Vorrat an Kopien, Klassenwahl, Fähigkeiten und Sammlung vorbereitet |
-| [0.1.74](0.1.74.md) | Platz im Kampf: kleinere Drachen, mehr Abstand, neue Wellen aus Wasser und Feuer, ältere Zonen wieder erreichbar |
-| [0.1.73](0.1.73.md) | Neue Drachen: ganzer Körper je Klasse, Aura, Sterne sichtbar, Drehen zum Ziel, Spezialangriffe je Klasse |
-| [0.1.72](0.1.72.md) | Erste Schwachstelle geführt, Kiste vor dem Tipp, Max bis zum Ziel der Kiste, Licht und Dunkel auf der Karte |
-| [0.1.71](0.1.71.md) | Nach der Zeitstufe: immer in die Basis, Tafel mit dem erreichten Weg |
-| [0.1.70](0.1.70.md) | Feinschliff: Forschung mittig, Siegel mit Lauflicht und Karte, Tempo x3 |
-| [0.1.69](0.1.69.md) | 500 Stufen: alle Verbesserungen bis 500, kleinere Wirkung je Stufe, Preise nach dem Goldertrag, alte Stände umgerechnet |
-| [0.1.68](0.1.68.md) | Durch das Tor: Basis mit Siegel und Karte, Erklärung beim Öffnen, Buchseiten auf dem Feld, Feld Lage bleibt, Kostenkurve bis 500 |
-| [0.1.67](0.1.67.md) | Das Siegel: ein Knopf für Vormarsch und Tempo, Karte als Symbol rechts unten mit Halteknopf, Basis als Ort auf der Karte |
-| [0.1.66](0.1.66.md) | Die Lage im Blick: Feld rechts im Kampf, Hinweise nach Ort, Einführung über dem Menü, sanfte Musik, Schatzkiste, schwerere Zeitstufe |
 | [0.1.65](0.1.65.md) | Die Startseite: drei Spielstände, Einstellungen für alle, die 50 Bühnen im Hintergrund |
 | [0.1.64](0.1.64.md) | Alles an seinen Platz: Tauschen im Kampf jederzeit, Schwachstelle in allen Türmen, neue Brutzeiten, Opferschale mit Stern-Kopien, Kopien überall sichtbar |
 | [0.1.63](0.1.63.md) | Die Zeitstufe legt los: startet sofort, mindestens 6 Wellen, Karten ohne Wiederholung, Schwachstelle ab Tor 10, neue Kesselchancen, Auto-Team ohne Leveln |

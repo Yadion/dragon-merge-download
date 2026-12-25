@@ -1,13 +1,13 @@
-# Dragon Gate: Echoes of Chronos, Testfassung 0.2.5 (Windows)
+# Dragon Merge: Testfassung 0.1.65 (Windows)
 
-Stand: 25.12.2026. Für Windows 10 und 11, je rund 340 MB.
+Stand: 21.12.2026. Für Windows 10 und 11, je rund 50 MB.
 
 | Download | Für wen |
 |---|---|
-| **[Dragon-Merge-Setup.exe](https://github.com/Yadion/dragon-merge-download/releases/latest/download/Dragon-Merge-Setup.exe)** | Empfohlen: Assistent mit Verknüpfung und sauberer Deinstallation |
-| [Dragon-Merge.zip](https://github.com/Yadion/dragon-merge-download/releases/latest/download/Dragon-Merge.zip) | Ohne Installation: entpacken und `DragonMerge.exe` starten |
+| **[Dragon-Merge-Setup.exe](https://github.com/Yadion/dragon-merge-download/raw/main/Dragon-Merge-Setup.exe)** | Empfohlen: Assistent mit Verknüpfung und sauberer Deinstallation |
+| [Dragon-Merge.zip](https://github.com/Yadion/dragon-merge-download/raw/main/Dragon-Merge.zip) | Ohne Installation: entpacken und `DragonMerge.exe` starten |
 
-Beide enthalten dasselbe Spiel und benutzen denselben Spielstand. Die Links führen immer zur neuesten Fassung, alle Fassungen stehen unter [Releases](https://github.com/Yadion/dragon-merge-download/releases).
+Beide enthalten dasselbe Spiel und benutzen denselben Spielstand.
 
 ## Installieren
 
@@ -18,44 +18,24 @@ Für ein Update einfach das neue Setup ausführen, deine Spielstände bleiben. E
 
 **Windows zeigt „Der Computer wurde durch Windows geschützt“?** Das ist kein Virenfund. Windows kennt die Datei noch nicht, weil sie keine bezahlte Signatur hat. „Weitere Informationen“, dann „Trotzdem ausführen“. Mit den Prüfsummen unten kannst du kontrollieren, dass deine Datei unverändert ist. Meldet dein Virenscanner das Setup, nimm die ZIP und schreib mir bitte kurz.
 
-## Neu seit 0.1.65
+## Neu seit 0.1.61
 
-[![Uralte Drachen in Flammen](patchnotes/bilder/0.2.5_uralt.jpg)](patchnotes/0.2.5.md)
+[![Die Startseite](patchnotes/bilder/0.1.65_startseite.jpg)](patchnotes/0.1.65.md)
 
-Aus Dragon Merge wird **Dragon Gate: Echoes of Chronos**. Setup, Ordner und Links heißen vorerst weiter wie bisher, und deine Spielstände bleiben.
+- **[Startseite](patchnotes/0.1.65.md):** Drei Spielstände, Einstellungen für alle und im Hintergrund die 50 Bühnen. Dein bisheriger Spielstand ist Reise 1.
+- **[Vollbild](patchnotes/0.1.65.md):** Das Spiel startet im Vollbild, die Größe wählst du in den Einstellungen.
+- **[Tauschen im Kampf](patchnotes/0.1.64.md):** Zieh Drachen jederzeit auf einen anderen Platz. Auch Turmbosse zeigen ihre Schwachstelle, und Eier brüten nach neuen Zeiten.
+- **[Zeitstufe](patchnotes/0.1.63.md):** Sie startet sofort und hat mindestens 6 Wellen. Kessel und goldenes Ei haben neue Chancen.
+- **[Ein starker Anfang](patchnotes/0.1.62.md):** Schatzkisten und geführter Teambau bis Tor 9.
 
-- **[Drachen in Flammen](patchnotes/0.2.5.md):** Epische, legendäre und uralte Drachen brennen in der Farbe ihres Elements.
-- **[150 Drachen](patchnotes/0.1.76.md):** fünf Klassen und fünf Seltenheiten je Element, dazu neue Gegner und 50 neue Torbosse.
-- **[Eine Welt aus einem Guss](patchnotes/0.2.4.md):** Basis und alle 50 Bühnen neu gezeichnet, mit Bewegung.
-- **[Chronos](patchnotes/0.2.0.md):** Am Ende der Reise wartet ein Drache.
-- **[Das Siegel](patchnotes/0.1.67.md):** Ein Knopf für Vormarsch und Tempo, die Karte liegt rechts unten.
-- **[500 Stufen](patchnotes/0.1.69.md):** Alle Verbesserungen gehen weiter, dein Team bleibt gleich stark.
+[![Tauschen im Kampf](patchnotes/bilder/0.1.64_tauschen.jpg)](patchnotes/0.1.64.md)
 
-[![Die neue Basis](patchnotes/bilder/0.2.4_basis.jpg)](patchnotes/0.2.4.md)
-
-Besonders hilfreich: Erkennst du im Kampf, welcher Drache welche Klasse hat? Und läuft das Spiel auf deinem Rechner flüssig?
+Besonders hilfreich: Findest du dich auf der Startseite sofort zurecht? Und reicht dir die Zeit, um im Kampf Drachen zu tauschen?
 
 **[Alle Patchnotes](patchnotes/README.md)**
 
 ## Versionen
 
-- [0.2.5](patchnotes/0.2.5.md) Drachen in Flammen: Feuer um epische, legendäre und uralte Drachen, alle 150 im Kampf feiner gezeichnet
-- [0.2.4](patchnotes/0.2.4.md) Eine Welt aus einem Guss: Basis, 50 Bühnen, Geisterwelt und Zeitstufe neu, doppelt so fein und mit Bewegung
-- [0.2.3](patchnotes/0.2.3.md) Das späte Spiel: Essenz für die Opferschale, gleichmäßigere Tore, fester Chronos, klügeres Auto-Team
-- [0.2.2](patchnotes/0.2.2.md) Sauber ausgerichtet: Zeiger und Forschung mittig, ganze Texte, stärkere Vorstufen der Wächter
-- [0.2.1](patchnotes/0.2.1.md) Ruhe im Team: kein Dauerfeuer der Fähigkeiten mehr
-- [0.2.0](patchnotes/0.2.0.md) Ein neues Gesicht: neuer Name, Chronos als Drache mit Schwachstelle, alle Gegner und Bosse neu, Eier, Nest, Kessel, Basis und Oberfläche neu gezeichnet
-- [0.1.76](patchnotes/0.1.76.md) Neue Drachen, neue Gegner: 150 Drachen, acht Gegnerarten aus sechs Rassen, 50 Torbosse, Vorstufen der Turmwächter, Kamera weiter weg
-- [0.1.75](patchnotes/0.1.75.md) Platz für 150 Drachen: gemeinsamer Vorrat an Kopien, Klassenwahl, Fähigkeiten und Sammlung vorbereitet
-- [0.1.74](patchnotes/0.1.74.md) Platz im Kampf: kleinere Drachen, mehr Abstand, neue Wellen aus Wasser und Feuer, ältere Zonen wieder erreichbar
-- [0.1.73](patchnotes/0.1.73.md) Neue Drachen: ganzer Körper je Klasse, Aura, Sterne sichtbar, Drehen zum Ziel, Spezialangriffe je Klasse
-- [0.1.72](patchnotes/0.1.72.md) Erste Schwachstelle geführt, Kiste vor dem Tipp, Max bis zum Ziel der Kiste, Licht und Dunkel auf der Karte
-- [0.1.71](patchnotes/0.1.71.md) Nach der Zeitstufe: immer in die Basis, Tafel mit dem erreichten Weg
-- [0.1.70](patchnotes/0.1.70.md) Feinschliff: Forschung mittig, Siegel mit Lauflicht und Karte, Tempo x3
-- [0.1.69](patchnotes/0.1.69.md) 500 Stufen: alle Verbesserungen bis 500, kleinere Wirkung je Stufe, Preise nach dem Goldertrag, alte Stände umgerechnet
-- [0.1.68](patchnotes/0.1.68.md) Durch das Tor: Basis mit Siegel und Karte, Erklärung beim Öffnen, Buchseiten auf dem Feld, Feld Lage bleibt, Kostenkurve bis 500
-- [0.1.67](patchnotes/0.1.67.md) Das Siegel: ein Knopf für Vormarsch und Tempo, Karte als Symbol rechts unten mit Halteknopf, Basis als Ort auf der Karte
-- [0.1.66](patchnotes/0.1.66.md) Die Lage im Blick: Feld rechts im Kampf, Hinweise nach Ort, Einführung über dem Menü, sanfte Musik, Schatzkiste, schwerere Zeitstufe
 - [0.1.65](patchnotes/0.1.65.md) Die Startseite: drei Spielstände, Einstellungen für alle, die 50 Bühnen im Hintergrund
 - [0.1.64](patchnotes/0.1.64.md) Alles an seinen Platz: Tauschen im Kampf jederzeit, Schwachstelle in allen Türmen, neue Brutzeiten, Opferschale mit Stern-Kopien, Kopien überall sichtbar
 - [0.1.63](patchnotes/0.1.63.md) Die Zeitstufe legt los: startet sofort, mindestens 6 Wellen, Karten ohne Wiederholung, Schwachstelle ab Tor 10, neue Kesselchancen, Auto-Team ohne Leveln
@@ -98,6 +78,6 @@ Was war unklar, wo hat es gehakt, wann wurde es langweilig oder zu schwer? Schre
 ## Prüfsummen (SHA-256)
 
 ```
-398361e0e273755f6b21f13f3bc8cf2963471ffce3935e38c4b0104686bd79d3  Dragon-Merge-Setup.exe
-801da6529671e1f12efa5e223854e07e48e0cfe74517ae4e35eacbecb9d100c7  Dragon-Merge.zip
+b0425bc53ee1ddccaa682659e8fbade7feb65e3ebe1670787133517ff77d5f41  Dragon-Merge-Setup.exe
+78f67c6ba92d3c1bbd55d0ccb63d8ed79a26804ec8e87716b7e7c4c6c5d9e01e  Dragon-Merge.zip
 ```
