@@ -1,6 +1,6 @@
-# Dragon Gate: Echoes of Chronos, Testfassung 0.2.5 (Windows)
+# Dragon Gate: Echoes of Chronos, Testfassung 0.2.20 (Windows)
 
-Stand: 25.12.2026. Für Windows 10 und 11, je rund 340 MB.
+Stand: 26.12.2026. Für Windows 10 und 11, je rund 340 MB.
 
 | Download | Für wen |
 |---|---|
@@ -20,27 +20,43 @@ Für ein Update einfach das neue Setup ausführen, deine Spielstände bleiben. E
 
 **Windows zeigt „Der Computer wurde durch Windows geschützt“?** Das ist kein Virenfund. Windows kennt die Datei noch nicht, weil sie keine bezahlte Signatur hat. „Weitere Informationen“, dann „Trotzdem ausführen“. Mit den Prüfsummen unten kannst du kontrollieren, dass deine Datei unverändert ist. Meldet dein Virenscanner das Setup, nimm die ZIP und schreib mir bitte kurz.
 
-## Neu seit 0.1.65
+## Neu seit 0.2.5
 
-[![Uralte Drachen in Flammen](patchnotes/bilder/0.2.5_uralt.jpg)](patchnotes/0.2.5.md)
+[![Die Fragmente bauen das Skelett von Chronos](patchnotes/bilder/0.2.20_bau.jpg)](patchnotes/0.2.20.md)
 
-Aus Dragon Merge wird **Dragon Gate: Echoes of Chronos**. Setup, Ordner und Links heißen vorerst weiter wie bisher, und deine Spielstände bleiben.
+Setup, Ordner und Links heißen vorerst weiter Dragon Merge, und deine Spielstände bleiben.
 
-- **[Drachen in Flammen](patchnotes/0.2.5.md):** Epische, legendäre und uralte Drachen brennen in der Farbe ihres Elements.
-- **[150 Drachen](patchnotes/0.1.76.md):** fünf Klassen und fünf Seltenheiten je Element, dazu neue Gegner und 50 neue Torbosse.
-- **[Eine Welt aus einem Guss](patchnotes/0.2.4.md):** Basis und alle 50 Bühnen neu gezeichnet, mit Bewegung.
-- **[Chronos](patchnotes/0.2.0.md):** Am Ende der Reise wartet ein Drache.
-- **[Das Siegel](patchnotes/0.1.67.md):** Ein Knopf für Vormarsch und Tempo, die Karte liegt rechts unten.
-- **[500 Stufen](patchnotes/0.1.69.md):** Alle Verbesserungen gehen weiter, dein Team bleibt gleich stark.
+- **[Chronos](patchnotes/0.2.20.md):** Die sechs Fragmente bauen sein Skelett, dann schließt ihn der Stein ein. Läuft die Zeit ab, [wird er wütend](patchnotes/0.2.16.md).
+- **[Tiefe Wunden](patchnotes/0.2.18.md):** Die dritte Stufe der Herausforderung braucht ab Tor 30 einen Tank und Heiler.
+- **[Große Karten](patchnotes/0.2.15.md):** Jeder Drache hat in der Sammlung seine eigene Karte, und [volle Reihen](patchnotes/0.2.14.md) bringen ein Ei.
+- **[Farmen und Aufstellen](patchnotes/0.2.13.md):** Sechs Aufstellungen, bessere Herausforderungen, ein wechselnder Händler.
+- **[Meilensteine](patchnotes/0.2.12.md):** Alle 50 Stufen wählst du eine von zwei starken Wirkungen.
+- **[Bosse mit Auftritt](patchnotes/0.2.11.md):** Große Bosse kommen mit eigener Szene, jede Schwachstelle ist ein Moment.
+- **[Der runde Anfang](patchnotes/0.2.9.md):** Klarere Einführung, Kämpfe mit Gewicht, ein Urteil vor jedem Tor.
 
-[![Die neue Basis](patchnotes/bilder/0.2.4_basis.jpg)](patchnotes/0.2.4.md)
+[![Sammlung mit großen Karten](patchnotes/bilder/0.2.15_karten.jpg)](patchnotes/0.2.15.md)
 
-Besonders hilfreich: Erkennst du im Kampf, welcher Drache welche Klasse hat? Und läuft das Spiel auf deinem Rechner flüssig?
+Besonders hilfreich: Ist am Anfang etwas unklar? Und fühlen sich die Herausforderungen ab Tor 30 schwer, aber fair an? Die neuesten Teile, Chronos und die Wunden, sind noch kaum gespielt.
 
 **[Alle Patchnotes](patchnotes/README.md)**
 
 ## Versionen
 
+- [0.2.20](patchnotes/0.2.20.md) Sechs Teile, ein Drache: neue Fragmente bauen vor dem Kampf das Skelett von Chronos
+- [0.2.19](patchnotes/0.2.19.md) Gebeine der Zeit: Chronos kämpft zuerst als Skelett, dann im Stein, und steht schon am Platz
+- [0.2.18](patchnotes/0.2.18.md) Tiefe Wunden: Herausforderung III braucht Tank und Heiler
+- [0.2.17](patchnotes/0.2.17.md) Das Kampfbuch: Bosskämpfe und genutzte Mechaniken im Spielstand
+- [0.2.16](patchnotes/0.2.16.md) Chronos wird wütend: Bosswut statt Niederlage, Schwachstellen ohne Grenze, Zufallsfund, tote Drachen bleiben tot
+- [0.2.15](patchnotes/0.2.15.md) Große Karten: Sammlung mit einer Karte je Drache, Regenringe zu verschiedenen Zeiten
+- [0.2.14](patchnotes/0.2.14.md) Volle Reihen: ein sicheres Ei je voller Reihe der Sammlung, Feuerball statt Feuerwand
+- [0.2.13](patchnotes/0.2.13.md) Farmen und Aufstellen: sechs Aufstellungen, Herausforderungen mit Panzer, wechselnder Händler, zähere Türme, alte Tore farmen
+- [0.2.12](patchnotes/0.2.12.md) Meilensteine: zwei Wirkungen zur Wahl alle 50 Stufen, längere Kämpfe, Chronos spricht, Schriftgröße
+- [0.2.11](patchnotes/0.2.11.md) Bosse mit Auftritt: Nahaufnahme, große Szene bei jeder Schwachstelle, neues Feuer
+- [0.2.10](patchnotes/0.2.10.md) Aufgeräumt: ein Rahmen für alles, neuer Vormarsch, Ziel mit Balken, Optionen mit Reitern
+- [0.2.9](patchnotes/0.2.9.md) Der runde Anfang: klare Einführung, Kämpfe mit Gewicht, Urteil vor dem Kampf, gleichmäßigere späte Tore
+- [0.2.8](patchnotes/0.2.8.md) Kathedrale und Turm: Fusionshalle und Turmtreppe im Stil der neuen Basis
+- [0.2.7](patchnotes/0.2.7.md) Der Weg zu Chronos: Wunsch-Ei für fehlende Drachen, Ziel nach Tor 50, aktives Spielen zählt mehr, elf Fehler behoben
+- [0.2.6](patchnotes/0.2.6.md) Die richtige Aufstellung: mehr Bonus für alle fünf Klassen und für Drachen im Vorteil, Zeichen im Licht der Schwachstelle
 - [0.2.5](patchnotes/0.2.5.md) Drachen in Flammen: Feuer um epische, legendäre und uralte Drachen, alle 150 im Kampf feiner gezeichnet
 - [0.2.4](patchnotes/0.2.4.md) Eine Welt aus einem Guss: Basis, 50 Bühnen, Geisterwelt und Zeitstufe neu, doppelt so fein und mit Bewegung
 - [0.2.3](patchnotes/0.2.3.md) Das späte Spiel: Essenz für die Opferschale, gleichmäßigere Tore, fester Chronos, klügeres Auto-Team
@@ -100,6 +116,6 @@ Was war unklar, wo hat es gehakt, wann wurde es langweilig oder zu schwer? Schre
 ## Prüfsummen (SHA-256)
 
 ```
-398361e0e273755f6b21f13f3bc8cf2963471ffce3935e38c4b0104686bd79d3  Dragon-Merge-Setup.exe
-801da6529671e1f12efa5e223854e07e48e0cfe74517ae4e35eacbecb9d100c7  Dragon-Merge.zip
+21c51187c9cc20fbe98f5ad1a0c0c71aba7969a15c9be7f5d94c7b287684747d  Dragon-Merge-Setup.exe
+42067dcba9cd45161d6cb33bd6028fb455f488db4ae9f699a698406539202e38  Dragon-Merge.zip
 ```

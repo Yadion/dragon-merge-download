@@ -4,6 +4,21 @@ Jede Version mit Bildern. Ältere Versionen stehen kurz in der [README](../READM
 
 | Version | Thema |
 |---|---|
+| [0.2.20](0.2.20.md) | Sechs Teile, ein Drache: neue Fragmente bauen vor dem Kampf das Skelett von Chronos |
+| [0.2.19](0.2.19.md) | Gebeine der Zeit: Chronos kämpft zuerst als Skelett, dann im Stein, und steht schon am Platz |
+| [0.2.18](0.2.18.md) | Tiefe Wunden: Herausforderung III braucht Tank und Heiler |
+| [0.2.17](0.2.17.md) | Das Kampfbuch: Bosskämpfe und genutzte Mechaniken im Spielstand |
+| [0.2.16](0.2.16.md) | Chronos wird wütend: Bosswut statt Niederlage, Schwachstellen ohne Grenze, Zufallsfund, tote Drachen bleiben tot |
+| [0.2.15](0.2.15.md) | Große Karten: Sammlung mit einer Karte je Drache, Regenringe zu verschiedenen Zeiten |
+| [0.2.14](0.2.14.md) | Volle Reihen: ein sicheres Ei je voller Reihe der Sammlung, Feuerball statt Feuerwand |
+| [0.2.13](0.2.13.md) | Farmen und Aufstellen: sechs Aufstellungen, Herausforderungen mit Panzer, wechselnder Händler, zähere Türme, alte Tore farmen |
+| [0.2.12](0.2.12.md) | Meilensteine: zwei Wirkungen zur Wahl alle 50 Stufen, längere Kämpfe, Chronos spricht, Schriftgröße |
+| [0.2.11](0.2.11.md) | Bosse mit Auftritt: Nahaufnahme, große Szene bei jeder Schwachstelle, neues Feuer |
+| [0.2.10](0.2.10.md) | Aufgeräumt: ein Rahmen für alles, neuer Vormarsch, Ziel mit Balken, Optionen mit Reitern |
+| [0.2.9](0.2.9.md) | Der runde Anfang: klare Einführung, Kämpfe mit Gewicht, Urteil vor dem Kampf, gleichmäßigere späte Tore |
+| [0.2.8](0.2.8.md) | Kathedrale und Turm: Fusionshalle und Turmtreppe im Stil der neuen Basis |
+| [0.2.7](0.2.7.md) | Der Weg zu Chronos: Wunsch-Ei für fehlende Drachen, Ziel nach Tor 50, aktives Spielen zählt mehr, elf Fehler behoben |
+| [0.2.6](0.2.6.md) | Die richtige Aufstellung: mehr Bonus für alle fünf Klassen und für Drachen im Vorteil, Zeichen im Licht der Schwachstelle |
 | [0.2.5](0.2.5.md) | Drachen in Flammen: Feuer um epische, legendäre und uralte Drachen, alle 150 im Kampf feiner gezeichnet |
 | [0.2.4](0.2.4.md) | Eine Welt aus einem Guss: Basis, 50 Bühnen, Geisterwelt und Zeitstufe neu, doppelt so fein und mit Bewegung |
 | [0.2.3](0.2.3.md) | Das späte Spiel: Essenz für die Opferschale, gleichmäßigere Tore, fester Chronos, klügeres Auto-Team |
